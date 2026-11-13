@@ -3,11 +3,12 @@
   "version": "1.0.0",
   "description": "JanaSahay – Smart Government Schemes Discovery and Assistance Portal (South India)",
   "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js",
     "server": "node server/server.js",
     "client": "npm --prefix client run dev",
     "install:all": "npm install && npm --prefix server install && npm --prefix client install",
-    "build:client": "npm --prefix client run build",
-    "start": "node server/server.js"
+    "build:client": "npm --prefix client run build"
   },
   "keywords": [
     "janasahay",
