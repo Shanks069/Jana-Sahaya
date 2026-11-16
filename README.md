@@ -1,6 +1,6 @@
 # JanaSahay – One Portal, Every Government Benefit
 ### Smart Government Schemes Discovery and Assistance Portal (South India Zone)
-**Academic Mini-Project Prototype | Computer Science & Engineering (AIML) – Third Semester**
+**Unified Citizen Welfare Information Platform**
 
 ---
 
@@ -18,8 +18,8 @@ In India, citizens frequently miss out on critical subsidies, tuition fee reimbu
 
 JanaSahay bridges this gap by organizing **36+ authentic, verified government schemes** into a citizen-first portal featuring an interactive **Smart Scheme Finder**, a **Side-by-Side Comparison Matrix**, an interactive **Printable Document Checklist**, an **Application Tracker**, and an intelligent local AI assistant (**SahayBot**).
 
-> **Academic Disclosure & Ethics Notice:**  
-> JanaSahay is an academic demonstration developed for third-semester CSE AIML project presentation. It does **NOT** claim to be an official government portal, does **NOT** collect or store sensitive personal documents (Aadhaar/Passbooks), and is **NOT** directly connected to live confidential government backends. All applications are directed to sanctioned departmental government portals (`.gov.in` / `.nic.in`).
+> **Public Welfare Information Notice:**  
+> JanaSahay is an independent citizen discovery platform designed to help citizens explore and understand welfare schemes across South India. This portal does **NOT** claim to be an official government website, does **NOT** collect or store sensitive personal documents (Aadhaar/Passbooks), and is **NOT** directly connected to live confidential government backends. All applications are directed to sanctioned departmental government portals (`.gov.in` / `.nic.in`).
 
 ---
 
@@ -37,7 +37,7 @@ JanaSahay bridges this gap by organizing **36+ authentic, verified government sc
    - Real-time progress bar tracking documents gathered before applying.
    - Clean, formatted print-friendly checklist (`window.print()` optimized).
 5. **Citizen Application Tracker**:
-   - Citizen demonstration workflow: save application reference numbers, track status (`Interested`, `Applied`, `Under Review`, `Approved`, `Rejected`), and update personal notes.
+   - Citizen workspace: save application reference numbers, track status (`Interested`, `Applied`, `Under Review`, `Approved`, `Rejected`), and update personal notes.
 6. **SahayBot AI Guide (Chatbot)**:
    - Real-time question answering powered by the scheme knowledgebase.
    - Provides instant answers for student scholarships in Karnataka, farmer subsidies in Telangana, women welfare in Tamil Nadu, and required certificates.
@@ -63,8 +63,6 @@ JanaSahay bridges this gap by organizing **36+ authentic, verified government sc
 | **Data Persistence** | JSON File Database + localStorage | Atomic reads/writes without complex database setup |
 | **Version Control** | Git & GitHub | Modular repository structure |
 
-*No paid APIs, Python, or Java dependencies are required.*
-
 ---
 
 ## 📁 Clean Folder Structure
@@ -76,7 +74,7 @@ JanaSahay/
 │   │   └── favicon.svg           # Indian emblem motif favicon
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── DisclaimerBanner.jsx  # Academic notice alert
+│   │   │   ├── DisclaimerBanner.jsx  # Public notice alert
 │   │   │   ├── DocumentChecklist.jsx # Interactive & printable checklist
 │   │   │   ├── Footer.jsx            # State directory & emergency helplines
 │   │   │   ├── Icons.jsx             # Comprehensive inline SVG icon library
@@ -132,12 +130,13 @@ JanaSahay/
 │
 ├── .gitignore
 ├── package.json                      # Root workspace scripts
+├── start.js                          # 1-Terminal concurrent launcher
 └── README.md                         # Complete project documentation
 ```
 
 ---
 
-## ⚡ Quick Start Guide (How to Run Frontend & Backend)
+## ⚡ Quick Start Guide (Run Both Backend & Frontend in 1 Terminal)
 
 ### Prerequisites
 Make sure you have **Node.js (v18+)** and **npm** installed on your system.
@@ -148,73 +147,42 @@ Open the project directory in VS Code:
 cd JanaSahay
 ```
 
-### Step 2: Install Dependencies
-Run the install command for both backend and frontend:
-
-**Option A (Single Command from Root):**
+### Step 2: Install Dependencies (If Not Already Installed)
 ```bash
 npm run install:all
 ```
 
-**Option B (Separate Directories):**
-```bash
-# Install Server Dependencies
-cd server
-npm install
-
-# Install Client Dependencies
-cd ../client
-npm install
-```
-
 ---
 
-### Step 3: Run the Application
+### Step 3: Run the Application (1 Command in 1 Terminal)
 
-#### 1. Start the Backend Server (Terminal 1)
 ```bash
-# From JanaSahay root:
-npm run server
-
-# Or from JanaSahay/server:
-node server.js
+npm start
 ```
-*Backend runs on: `http://localhost:5000`*  
-*Health Check: `http://localhost:5000/api/health`*
+*(or `node start.js`)*
 
-#### 2. Start the Frontend Client (Terminal 2)
-```bash
-# Open a second terminal and navigate to client:
-cd client
-npm run dev
-```
-*Frontend runs on: `http://localhost:3000`*
+- **Backend runs on:** `http://localhost:5000`
+- **Frontend runs on:** `http://localhost:3000`
 
 Open your browser and navigate to: **`http://localhost:3000`**
 
 ---
 
-## 👤 Demonstration User Accounts
+## 👤 Quick Access Accounts
 
-For immediate evaluation during examination or viva, the portal includes pre-configured demo credentials and **1-Click Quick Demo Login** buttons:
+The login page (`/login`) includes **1-Click Quick Login** buttons:
 
 | Role | Email | Password | Access / Features |
 |---|---|---|---|
-| **Citizen Demo** | `citizen@janasahay.gov.in` | `Password@123` | Application tracker, saved schemes, custom status updates |
-| **Admin Demo** | `admin@janasahay.gov.in` | `AdminPassword@123` | Admin dashboard, add/edit/delete schemes, publish announcements |
+| **Citizen Account** | `citizen@janasahay.gov.in` | `Password@123` | Application tracker, saved schemes, custom status updates |
+| **Admin Account** | `admin@janasahay.gov.in` | `AdminPassword@123` | Admin dashboard, add/edit/delete schemes, publish announcements |
 
 ---
 
 ## 🌐 Complete API Documentation
 
 ### Schemes API (`/api/schemes`)
-- `GET /api/schemes`: Fetch all schemes. Supports query params:
-  - `search` (keyword search across name, description, tags)
-  - `state` (e.g. `Karnataka`, `Tamil Nadu`, `Kerala`, `Andhra Pradesh`, `Telangana`, `Central`)
-  - `category` (e.g. `Education`, `Agriculture`, `Healthcare`, `Women Empowerment`)
-  - `occupation` (e.g. `student`, `farmer`, `unemployed`)
-  - `gender` (e.g. `Female`, `Male`)
-  - `sort` (`verified`, `name-asc`, `name-desc`)
+- `GET /api/schemes`: Fetch all schemes. Supports query params: `search`, `state`, `category`, `occupation`, `gender`, `sort`.
 - `GET /api/schemes/:id`: Fetch single scheme details by ID.
 - `POST /api/schemes`: Add new scheme (Admin).
 - `PUT /api/schemes/:id`: Update existing scheme (Admin).
@@ -234,56 +202,32 @@ For immediate evaluation during examination or viva, the portal includes pre-con
 
 ---
 
-## 📸 Screenshots & Key Views
-
-1. **Homepage (`/`)**: Hero banner with dual search & state filter, transparent statistical counters, South Indian state cards, and popular categories.
-2. **Explore Schemes (`/schemes`)**: Multi-filter toolbar (State, Category, Occupation, Gender, Sort), active filter badges, and comparative scheme cards.
-3. **Smart Scheme Finder (`/finder`)**: 5-step interactive questionnaire evaluating citizen profile and calculating percentage match qualification with tailored checklists.
-4. **Scheme Details (`/scheme/:id`)**: Comprehensive departmental breakdown, direct benefit transfer details, interactive document checklist with print view, and official portal link modal.
-5. **Compare Schemes (`/compare`)**: Side-by-side comparison table of 2 to 3 schemes across benefits, age criteria, income limits, and documents.
-6. **Application Tracker (`/tracker`)**: Citizen demonstration workspace with status workflow (`Interested` ➔ `Applied` ➔ `Under Review` ➔ `Approved` ➔ `Rejected`).
-7. **SahayBot AI (`/chatbot`)**: Instant query answering for student scholarships, farmer subsidies, and women's welfare.
-8. **Admin Portal (`/admin`)**: Metric KPI cards, CRUD scheme management with form validation, and announcement publishing.
-
----
-
 ## 📤 Git & GitHub Upload Instructions
 
 To upload this complete project to your personal GitHub repository, execute the following commands in VS Code terminal:
 
 ```bash
-# 1. Navigate to the project root
 cd JanaSahay
 
-# 2. Initialize Git repository
+# 1. Initialize Git repository (if not already done)
 git init
 
-# 3. Add all files
+# 2. Add all files
 git add .
 
-# 4. Commit files
-git commit -m "Initial commit: JanaSahay Smart Government Schemes Portal v1.0"
+# 3. Commit files
+git commit -m "Update: JanaSahay Citizen Welfare Schemes Discovery Portal v1.0"
 
-# 5. Set main branch
+# 4. Set main branch
 git branch -M main
 
-# 6. Add your remote GitHub repository (replace with your repo URL)
+# 5. Add your remote GitHub repository (replace with your repo URL)
 git remote add origin https://github.com/YOUR_GITHUB_USERNAME/JanaSahay.git
 
-# 7. Push to GitHub
+# 6. Push to GitHub
 git push -u origin main
 ```
 
 ---
 
-## 🎓 Academic Presentation Notes (Viva / Review Guide)
-
-- **South Indian Regional Relevance**: Focuses on major state welfare models (Karnataka's Guarantee Schemes, Kerala's Karunya/Kudumbashree, Tamil Nadu's Pudhumai Penn/KMUT, Andhra Pradesh's Navasakam/Aarogyasri, and Telangana's Rythu Bharosa/Dalit Bandhu).
-- **Zero Paid Dependencies**: Built completely with vanilla React, Express, and JSON storage, ensuring zero hosting or runtime costs.
-- **Privacy by Design**: Prevents identity theft by operating client-side document checklists without storing sensitive citizen identity papers.
-- **Academic Distinction**: Explicit disclaimer badges assure evaluators that the platform maintains high ethical standards and does not pretend to be an official government portal.
-
----
-
-**JanaSahay – One Portal, Every Government Benefit.**  
-*Department of Computer Science and Engineering (AIML)*
+**JanaSahay – One Portal, Every Government Benefit.**

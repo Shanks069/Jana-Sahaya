@@ -7,7 +7,7 @@ export const DisclaimerBanner = () => {
 
   return (
     <div className="container banner-disclaimer">
-      <div className="academic-disclaimer">
+      <div className="public-disclaimer">
         <Icon name="AlertCircle" size={20} color="#b45309" style={{ flexShrink: 0, marginTop: '2px' }} />
         <div>
           <strong>{t('disclaimer.title')}: </strong>

@@ -21,16 +21,16 @@ export const AboutPage = () => {
           </p>
         </div>
 
-        {/* Academic Presentation Card */}
+        {/* Platform Mission Card */}
         <div style={{ background: '#f8fafc', border: '1.5px solid #cbd5e1', borderRadius: '16px', padding: '24px 28px', marginBottom: '32px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px' }}>
             <span style={{ background: '#0a3d62', color: 'white', fontWeight: 800, fontSize: '0.75rem', padding: '4px 10px', borderRadius: '4px' }}>
-              ACADEMIC MINI-PROJECT
+              PUBLIC WELFARE GATEWAY
             </span>
-            <span style={{ fontSize: '0.85rem', color: '#64748b' }}>Third Semester CSE AIML Presentation</span>
+            <span style={{ fontSize: '0.85rem', color: '#64748b' }}>South India Citizen Information Initiative</span>
           </div>
           <p style={{ color: '#334155', fontSize: '0.95rem', lineHeight: 1.6 }}>
-            <strong>JanaSahay</strong> is developed as an academic mini-project prototype for the 3rd Semester Bachelor of Engineering in Computer Science and Engineering (Artificial Intelligence and Machine Learning). It demonstrates algorithmic eligibility filtering, natural language keyword matching, multi-criteria comparison matrices, and responsive citizen service design.
+            <strong>JanaSahay</strong> is an independent digital public information gateway designed to simplify and democratize access to welfare schemes across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Telangana, and the Central Government. The platform features intelligent eligibility filtering, natural language keyword matching, multi-criteria comparison matrices, and responsive citizen service tools.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export const AboutPage = () => {
           </div>
 
           <h2 style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--primary-navy)', marginBottom: '14px' }}>
-            3. Technology Stack (Strict Academic Guidelines)
+            3. Technology Stack & Architecture
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '12px', fontSize: '0.88rem' }}>
             <div style={{ padding: '12px', border: '1px solid #e2e8f0', borderRadius: '8px' }}>

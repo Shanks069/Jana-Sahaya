@@ -17,8 +17,8 @@
     "react",
     "express",
     "welfare",
-    "academic-project"
+    "citizen-services"
   ],
-  "author": "JanaSahay Project Team - CSE AIML",
+  "author": "JanaSahay Project Team",
   "license": "MIT"
 }

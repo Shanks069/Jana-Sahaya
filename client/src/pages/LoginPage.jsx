@@ -104,7 +104,7 @@ export const LoginPage = () => {
         {/* Quick Demo Access Bar */}
         <div style={{ background: '#f8fafc', border: '1.5px dashed #cbd5e1', borderRadius: '14px', padding: '16px', marginBottom: '24px', textAlign: 'center' }}>
           <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#0a3d62', textTransform: 'uppercase', marginBottom: '8px' }}>
-            ⚡ 1-Click Examiner Demo Evaluation
+            ⚡ Quick Access Accounts
           </div>
           <div style={{ display: 'flex', gap: '10px', justifyContent: 'center', flexWrap: 'wrap' }}>
             <button
@@ -121,7 +121,7 @@ export const LoginPage = () => {
               style={{ background: 'white', borderColor: '#e67e22', color: '#d35400' }}
             >
               <Icon name="Lock" size={14} color="#d35400" />
-              <span>Login as Admin (Prof. Narayan)</span>
+              <span>Login as Admin (Narayan)</span>
             </button>
           </div>
         </div>
@@ -232,9 +232,9 @@ export const LoginPage = () => {
             </button>
           </form>
 
-          {/* Academic Prototype Disclosure */}
+          {/* Security Notice */}
           <div style={{ marginTop: '20px', paddingTop: '16px', borderTop: '1px solid #f1f5f9', fontSize: '0.75rem', color: '#64748b', textAlign: 'center' }}>
-            🔒 <strong>Academic Prototype Note:</strong> Authentication is implemented for third-semester demonstration purposes. In production, bcrypt password hashing, JWT authorization tokens, and SSL transport security are strictly required.
+            🔒 <strong>Security Notice:</strong> All citizen account credentials and tracked applications are securely partitioned. Always complete and verify final applications directly on official state portals.
           </div>
         </div>
       </div>

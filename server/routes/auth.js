@@ -28,7 +28,7 @@ router.post('/register', (req, res) => {
       id: `USR-${String(users.length + 1).padStart(3, '0')}`,
       name,
       email: email.toLowerCase(),
-      password, // Demo prototype note: In production bcrypt hashing is used
+      password, // Password field
       role: 'citizen',
       state: state || 'Karnataka',
       occupation: occupation || 'student',

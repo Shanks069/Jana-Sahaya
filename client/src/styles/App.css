@@ -235,7 +235,7 @@
 }
 
 /* Disclaimer Banner */
-.academic-disclaimer {
+.public-disclaimer {
   background: linear-gradient(90deg, #fff9e6 0%, #fef5ec 100%);
   border-left: 4px solid var(--accent-saffron);
   padding: 10px 16px;
@@ -247,7 +247,7 @@
   align-items: flex-start;
   gap: 12px;
 }
-.academic-disclaimer strong {
+.public-disclaimer strong {
   color: #92400e;
 }
 

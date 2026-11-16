@@ -53,7 +53,7 @@ export const HomePage = () => {
 
   return (
     <div>
-      {/* Top Academic Disclaimer */}
+      {/* Top Disclaimer Banner */}
       <DisclaimerBanner />
 
       {/* Hero Section */}

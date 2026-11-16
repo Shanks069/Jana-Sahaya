@@ -50,7 +50,7 @@ router.post('/', (req, res) => {
       referenceNumber: referenceNumber || `REF-${Math.floor(100000 + Math.random() * 900000)}`,
       appliedDate: appliedDate || new Date().toISOString().split('T')[0],
       status: status || 'Interested',
-      notes: notes || 'Citizen demonstration record created.',
+      notes: notes || 'Citizen application record created.',
       lastUpdated: new Date().toISOString().split('T')[0]
     };
 

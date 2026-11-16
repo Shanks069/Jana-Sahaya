@@ -200,7 +200,7 @@ export const ApplicationTrackerPage = () => {
               {t('nav.tracker')}
             </h1>
             <p style={{ color: '#64748b', fontSize: '0.95rem' }}>
-              Citizen demonstration workspace to record, monitor, and update your government scheme application reference numbers.
+              Citizen workspace to record, monitor, and update your government scheme application reference numbers.
             </p>
           </div>
 
@@ -208,7 +208,7 @@ export const ApplicationTrackerPage = () => {
             {!isAuthenticated && (
               <button onClick={() => demoLogin('citizen')} className="btn btn-outline btn-sm">
                 <Icon name="Users" size={14} />
-                <span>Quick Demo Login (Citizen)</span>
+                <span>Quick Login (Citizen)</span>
               </button>
             )}
             <button onClick={() => setShowAddModal(true)} className="btn btn-primary">
@@ -218,12 +218,12 @@ export const ApplicationTrackerPage = () => {
           </div>
         </div>
 
-        {/* Essential Academic Notice */}
+        {/* Citizen Tracker Notice */}
         <div style={{ background: '#eff6ff', border: '1px solid #bfdbfe', borderRadius: '12px', padding: '14px 18px', fontSize: '0.85rem', color: '#1e40af', marginBottom: '24px', display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
           <Icon name="Info" size={18} color="#1d4ed8" style={{ flexShrink: 0, marginTop: '2px' }} />
           <div>
-            <strong>Citizen-Maintained Demonstration Tracker: </strong>
-            These records are maintained directly by you for demonstration and portfolio tracking purposes. JanaSahay does not connect to live confidential government backends; official application decisions must be confirmed on designated state portals (Seva Sindhu, e-Sevai, Akshaya, MeeSeva, etc.).
+            <strong>Citizen Application Tracker: </strong>
+            These records are maintained directly by you to help you track your submissions and reference numbers in one place. Official application approvals and disbursements must be verified through the respective Government portals (Seva Sindhu, e-Sevai, Akshaya, MeeSeva, etc.).
           </div>
         </div>
 

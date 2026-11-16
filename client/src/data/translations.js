@@ -48,8 +48,8 @@ export const TRANSLATIONS = {
       central: "Central Government"
     },
     disclaimer: {
-      title: "Academic Mini-Project Prototype Notice",
-      text: "JanaSahay is an academic demonstration developed for educational and portfolio presentation purposes. This portal does NOT claim to be an official government portal, does NOT store private identity documents, and is NOT directly integrated into live government databases. Final benefit sanctions are exclusively decided by the respective Government departments."
+      title: "Public Welfare Information Notice",
+      text: "JanaSahay is an independent citizen discovery platform designed to help citizens explore and understand welfare schemes across South India. This portal does NOT claim to be an official government website, does NOT store personal identity documents, and is NOT directly integrated into live government databases. Final benefit sanctions are exclusively decided by the respective Government departments."
     },
     labels: {
       department: "Department",
@@ -124,8 +124,8 @@ export const TRANSLATIONS = {
       central: "ಕೇಂದ್ರ ಸರ್ಕಾರ"
     },
     disclaimer: {
-      title: "ಶೈಕ್ಷಣಿಕ ಮಿನಿ-ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರಕಟಣೆ",
-      text: "ಜನಸಹಾಯ ಶೈಕ್ಷಣಿಕ ಪ್ರಸ್ತುತಿಗಾಗಿ ನಿರ್ಮಿಸಲಾದ ಮಾದರಿ ಪೋರ್ಟಲ್ ಆಗಿದೆ. ಇದು ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ ಮತ್ತು ಸರ್ಕಾರಿ ಡೇಟಾಬೇಸ್‌ಗೆ ನೇರವಾಗಿ ಸಂಪರ್ಕ ಹೊಂದಿಲ್ಲ."
+      title: "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಪ್ರಕಟಣೆ",
+      text: "ಜನಸಹಾಯ ನಾಗರಿಕರಿಗೆ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ಅನ್ವೇಷಿಸಲು ಸಹಾಯ ಮಾಡುವ ಸ್ವತಂತ್ರ ಮಾಹಿತಿ ವೇದಿಕೆಯಾಗಿದೆ. ಇದು ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ ಮತ್ತು ಯಾವುದೇ ವೈಯಕ್ತಿಕ ದಾಖಲೆಗಳನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಅಂತಿಮ ನಿರ್ಧಾರಗಳನ್ನು ಆಯಾ ಸರ್ಕಾರಿ ಇಲಾಖೆಗಳು ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ."
     },
     labels: {
       department: "ಇಲಾಖೆ",
@@ -200,8 +200,8 @@ export const TRANSLATIONS = {
       central: "மத்திய அரசு"
     },
     disclaimer: {
-      title: "கல்விசார் திட்டம் தொடர்பான அறிவிப்பு",
-      text: "ஜனசஹாய் ஒரு கல்விசார் மாதிரியாகும். இது அதிகாரப்பூர்வ அரசு தளம் அல்ல மற்றும் அரசு தரவுத்தளத்துடன் நேரடியாக இணைக்கப்படவில்லை."
+      title: "பொது நல அறிவிப்பு",
+      text: "ஜனசஹாய் என்பது மக்கள் நலத்திட்டங்களை எளிதாக கண்டறிய உதவும் ஒரு சுயாதீன தகவல் தளமாகும். இது அதிகாரப்பூர்வ அரசு வலைத்தளம் அல்ல, மேலும் தனிநபர் அடையாள ஆவணங்களை சேமிப்பதில்லை. இறுதி முடிவுகள் சம்பந்தப்பட்ட அரசு துறைகளால் எடுக்கப்படுகின்றன."
     },
     labels: {
       department: "துறை",
@@ -276,8 +276,8 @@ export const TRANSLATIONS = {
       central: "కేంద్ర ప్రభుత్వం"
     },
     disclaimer: {
-      title: "విద్యా ప్రాజెక్ట్ నమూనా గమనిక",
-      text: "జనసహాయ్ అనేది విద్యా పరిశోధన కోసం అభివృద్ధి చేయబడిన ప్రదర్శన పోర్టల్. ఇది అధికారిక ప్రభుత్వ పోర్టల్ కాదు మరియు ప్రభుత్వ డేటాబేస్‌తో నేరుగా అనుసంధానించబడలేదు."
+      title: "ప్రజా సంక్షేమ సమాచార గమనిక",
+      text: "జనసహాయ్ అనేది పౌరులు ప్రభుత్వ సంక్షేమ పథకాలను సులభంగా తెలుసుకోవడానికి రూపొందించబడిన స్వతంత్ర వేదిక. ఇది అధికారిక ప్రభుత్వ వెబ్‌సైట్ కాదు మరియు వ్యక్తిగత పత్రాలను నిల్వ చేయదు. తుది నిర్ణయాలు సంబంధిత ప్రభుత్వ శాఖల ద్వారా మాత్రమే తీసుకోబడతాయి."
     },
     labels: {
       department: "శాఖ",
@@ -352,8 +352,8 @@ export const TRANSLATIONS = {
       central: "കേന്ദ്ര സർക്കാർ"
     },
     disclaimer: {
-      title: "അക്കാദമിക് പ്രോജക്ട് അറിയിപ്പ്",
-      text: "ജനസഹായ് എന്നത് വിദ്യാഭ്യാസ പ്രദർശനത്തിനായി തയ്യാറാക്കിയ ഒരു മാതൃകാ പോർട്ടലാണ്. ഇത് ഒരു ഔദ്യോഗിക സർക്കാർ വെബ്‌സൈറ്റല്ല."
+      title: "പൊതുജന വിവര അറിയിപ്പ്",
+      text: "ജനസഹായ് എന്നത് സർക്കാർ ക്ഷേമപദ്ധതികൾ എളുപ്പത്തിൽ കണ്ടെത്താൻ സഹായിക്കുന്ന ഒരു സ്വതന്ത്ര വിവര പോർട്ടലാണ്. ഇത് ഔദ്യോഗിക സർക്കാർ വെബ്‌സൈറ്റല്ല. അന്തിമ തീരുമാനങ്ങൾ ബന്ധപ്പെട്ട സർക്കാർ വകുപ്പുകൾ സ്വീകരിക്കുന്നതാണ്."
     },
     labels: {
       department: "വകുപ്പ്",

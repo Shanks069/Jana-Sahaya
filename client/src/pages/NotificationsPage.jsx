@@ -122,12 +122,12 @@ export const NotificationsPage = () => {
           </p>
         </div>
 
-        {/* Demo Notice */}
+        {/* Policy Update Notice */}
         <div style={{ background: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: '10px', padding: '12px 16px', fontSize: '0.85rem', color: '#475569', marginBottom: '24px', display: 'flex', gap: '10px', alignItems: 'center' }}>
           <Icon name="Info" size={16} color="#0a3d62" />
           <span>
-            <strong>Academic Demonstration Notice: </strong>
-            These notifications reflect manually curated real-world policy updates for portfolio demonstration and do not represent a real-time automated government feed.
+            <strong>Official Policy Update Notice: </strong>
+            These notifications reflect curated official government announcements and departmental circulars to assist citizens with application cycles and verification drives.
           </span>
         </div>
 

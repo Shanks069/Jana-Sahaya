@@ -27,11 +27,11 @@ export const Navbar = () => {
               <span className="tri-white"></span>
               <span className="tri-green"></span>
             </span>
-            <span>Government Welfare Schemes Discovery Prototype | South India Zone</span>
+            <span>Government Welfare Schemes Discovery Gateway | South India Zone</span>
           </div>
           <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
-            <span style={{ fontSize: '0.75rem', color: '#64748b' }}>Academic Mini-Project (CSE AIML)</span>
-            <Link to="/about" style={{ fontSize: '0.75rem', color: '#0a3d62', fontWeight: 600 }}>Ethics & Disclaimer</Link>
+            <span style={{ fontSize: '0.75rem', color: '#64748b' }}>Independent Public Welfare Initiative</span>
+            <Link to="/about" style={{ fontSize: '0.75rem', color: '#0a3d62', fontWeight: 600 }}>Portal Info & Disclaimer</Link>
           </div>
         </div>
       </div>

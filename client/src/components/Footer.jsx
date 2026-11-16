@@ -10,7 +10,7 @@ export const Footer = () => {
     <footer className="footer no-print">
       <div className="container">
         <div className="footer-grid">
-          {/* Col 1: Brand & Academic Statement */}
+          {/* Col 1: Brand & Mission Statement */}
           <div className="footer-col" style={{ gridColumn: 'span 1' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '50%', background: '#ff9933', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -25,9 +25,8 @@ export const Footer = () => {
               A centralized welfare schemes discovery initiative focusing on South India: Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Telangana & Central Government schemes.
             </p>
             <div style={{ fontSize: '0.75rem', color: '#cbd5e1', background: 'rgba(255,255,255,0.06)', padding: '10px', borderRadius: '8px' }}>
-              <strong>🎓 Academic Mini-Project:</strong><br />
-              Department of Computer Science & Engineering (AIML)<br />
-              Third Semester Mini-Project Prototype
+              <strong>🏛️ Citizen Welfare Gateway:</strong><br />
+              Empowering citizens across South India with direct access to verified welfare programs and eligibility guidance.
             </div>
           </div>
 
@@ -117,10 +116,10 @@ export const Footer = () => {
         {/* Bottom Legal & Ethics Disclaimer */}
         <div className="footer-bottom">
           <div>
-            © {new Date().getFullYear()} <strong>JanaSahay</strong> – One Portal, Every Government Benefit. Built for Academic Demonstration.
+            © {new Date().getFullYear()} <strong>JanaSahay</strong> – One Portal, Every Government Benefit. All rights reserved.
           </div>
           <div style={{ display: 'flex', gap: '16px' }}>
-            <Link to="/about">Academic Disclosure</Link>
+            <Link to="/about">About JanaSahay</Link>
             <Link to="/contact">Grievance & Contact</Link>
           </div>
         </div>

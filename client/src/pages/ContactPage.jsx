@@ -92,7 +92,7 @@ export const ContactPage = () => {
                   Thank you! Your feedback has been recorded.
                 </h3>
                 <p style={{ fontSize: '0.85rem', color: '#14532d', marginBottom: '16px' }}>
-                  The JanaSahay academic review committee verifies citizen scheme inputs against official gazette publications.
+                  The JanaSahay editorial review team verifies citizen scheme inputs against official gazette publications.
                 </p>
                 <button onClick={() => setSubmitted(false)} className="btn btn-outline btn-sm">
                   Send Another Message
